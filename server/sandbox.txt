@@ -1,0 +1,14 @@
+К13.Осуществление брони на спектакль
+К14.Управление бронью мест (CRUD)
+К18.Оставление отзыва
+А19.Модерация отзывов
+
+RegKey              d+remmsca
+Account             d+remmsca
+ProfileInfo         d+remmsca
+Genre               d+remmsca
+Production          d+remmsca
+Room                d+remmsca
+ProductionRecord    d+remmsca
+OrderEntity         d+remmsca
+Comment             d+remmsca
